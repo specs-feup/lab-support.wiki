@@ -8,7 +8,7 @@ Locate the partition and add to fstab ([source](https://askubuntu.com/questions/
 * Create folder for mounting point (e.g., `/tera-linux`)
 * Give proper R/W permissions for all users, `chmod -R 777 /tera-linux`
 * Edit fstab, `nano /etc/fstab`
-* Adds a line such as `UUID=<UUID> /tera-linux/    ext4         auto,user,rw 0 0`
+* Adds a line such as `UUID=<UUID>    /tera-linux/    ext4         auto,user,rw 0 0`
 * Reboot
 
 Important: if the partition is LVM, you should not use UUID ([solution](https://xan.manning.io/2017/05/29/best-practice-for-mounting-an-lvm-logical-volume-with-etc-fstab.html))
