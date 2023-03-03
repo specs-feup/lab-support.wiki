@@ -1,5 +1,3 @@
-#Linux
-
 Linux-related stuff
 
 ## Mounting permanent disk for all users
